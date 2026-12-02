@@ -1,0 +1,37 @@
+{
+  "name": "advent-of-code-theme-pack",
+  "displayName": "Advent of Code Theme Pack",
+  "description": "Four dark VS Code themes inspired by the Advent of Code website.",
+  "version": "0.1.0",
+  "publisher": "your-publisher-id",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "AoC Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aoc-midnight-color-theme.json"
+      },
+      {
+        "label": "AoC Midnight Soft",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aoc-midnight-soft-color-theme.json"
+      },
+      {
+        "label": "AoC Terminal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aoc-terminal-color-theme.json"
+      },
+      {
+        "label": "AoC Aurora",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aoc-aurora-color-theme.json"
+      }
+    ]
+  }
+}
